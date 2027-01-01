@@ -126,6 +126,7 @@ The fast-moving frontier: environments designed to train and evaluate language-m
 - [Overcooked-AI](https://github.com/HumanCompatibleAI/overcooked_ai) - A cooperative cooking game widely used to study human-AI coordination.
 - [Neural MMO](https://github.com/NeuralMMO/environment) - A massively-multi-agent environment simulating many agents competing for resources in a persistent world.
 - [VMAS](https://github.com/proroklab/VectorizedMultiAgentSimulator) - A vectorized 2D physics simulator for fast multi-robot / swarm MARL.
+- [DECOY](https://github.com/HATS-ICT/decoy) - A Counter-Strike: Global Offensive simulator with waypoint-level movement decisions, PettingZoo support, and combat outcomes from models trained on tournament data.
 
 ## Board, Card & Strategy Games
 
