@@ -85,7 +85,8 @@ The fast-moving frontier: environments designed to train and evaluate language-m
 - [τ-bench (tau-bench)](https://github.com/sierra-research/tau-bench) - Evaluates agents on tool-use and policy-following in dynamic, user-in-the-loop customer-service domains.
 - [τ²-bench (tau2-bench)](https://github.com/sierra-research/tau2-bench) - A dual-control successor where both the agent and a simulated user can act on the environment.
 - [ToolBench](https://github.com/OpenBMB/ToolBench) - A large-scale environment/dataset for training and evaluating tool-use over 16k+ real APIs.
-- [Gorilla / APIBench](https://github.com/ShishirPatil/gorilla) - Connect LLMs to thousands of APIs; a reference environment for function-calling research.
+- [Gorilla / APIBench](https://github.com/ShishirPatil/gorilla)
+- [uk-statutory-rl-env](https://github.com/cairnscale/uk-statutory-rl-env) - Deterministic UK and EU statutory compliance benchmark environment with 146 tasks across 19 domains and zero-network grading. - Connect LLMs to thousands of APIs; a reference environment for function-calling research.
 
 ### Reasoning, Text & Game Agents
 
